@@ -1,11 +1,10 @@
 # App Gestion Parking — MVC PHP
 
-## Installation
+# Installation
 
-1. Copie le dossier `parking` dans `C:/xampp/htdocs/`
 2. Lance XAMPP (Apache + MySQL)
 3. Ouvre phpMyAdmin → Importer → sélectionne `database.sql` → Exécuter
-4. Ouvre `http://localhost/parking/public/index.php`
+4. Ouvre `http://localhost/soutenance/public/index.php?page=login`
 
 ## Comptes de démo
 - Admin : admin@parking.fr / password
